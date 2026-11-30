@@ -1,0 +1,6 @@
+{
+  "name": "Fernly",
+  "description": "Calm project management workspace with dashboard analytics, drag-and-drop kanban tasks, team calendar, and live appearance customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
