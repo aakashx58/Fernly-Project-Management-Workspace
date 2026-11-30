@@ -1,6 +1,8 @@
 # Fernly — Project Management Workspace
 
-**Fernly** is a calm project management workspace built as a Google AI Studio applet. It features dashboard analytics, drag-and-drop kanban tasks, a team calendar, and live appearance customization — powered by the Gemini AI API.
+**Fernly** is a calm project management workspace built as a Google AI Studio applet. It features dashboard analytics, drag-and-drop kanban tasks, a team calendar, and live appearance customization.
+
+<img width="1919" height="893" alt="image" src="https://github.com/user-attachments/assets/1fccd9db-f404-48dd-a292-646315b06df0" />
 
 ## Tech stack
 
